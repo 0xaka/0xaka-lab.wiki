@@ -1,4 +1,7 @@
 Welcome to the 0xaka-lab wiki!
-Pentest
-DevSecOps
-Admin-sys
+* Pentest
+* DevSecOps
+* CI/CD
+** gitlab
+** jenkins
+* Admin-sys
